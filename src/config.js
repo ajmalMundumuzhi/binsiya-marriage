@@ -1,6 +1,6 @@
 
-export const WHATSAPP_NUMBER = '+918086542622';
-export const CALL_NUMBER = '+918086542622';
+export const WHATSAPP_NUMBER = '+919847375378';
+export const CALL_NUMBER = '+919847375378';
 
 export const waLink = (text, number = WHATSAPP_NUMBER) =>
   `https://wa.me/${String(number).replace(/\D/g, '')}?text=${encodeURIComponent(text)}`;
