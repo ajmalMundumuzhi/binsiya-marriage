@@ -82,7 +82,7 @@ const Entrance = ({ onStartOpen, opening = false }) => {
           </p>
 
           <p className="font-serif italic font-light leading-tight tracking-wide text-7xl text-ivory sm:text-8xl">
-            Fathima
+            Binsiya
           </p>
 
           <div className="mt-8 gold-divider text-gold/80">
