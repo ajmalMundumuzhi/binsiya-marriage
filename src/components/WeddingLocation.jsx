@@ -1,33 +1,34 @@
-
 import React from 'react';
 import { motion } from 'framer-motion';
 import { MapPin, ExternalLink } from 'lucide-react';
 import { INVITE } from '../config';
 
 const WeddingLocation = () => {
-  const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(INVITE.venue)}`;
+  const mapUrl =
+    INVITE.mapUrl ||
+    `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(INVITE.venue)}`;
 
   return (
     <section
       id="location"
-      className="wedding-section border-t border-gold/15 px-6 py-28 text-center sm:py-36"
+      className="px-6 text-center border-t wedding-section border-gold/15 py-28 sm:py-36"
     >
       <motion.div
         initial={{ opacity: 0, y: 25 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8 }}
-        className="mx-auto max-w-xl"
+        className="max-w-xl mx-auto"
       >
         <p className="section-kicker">Join us at</p>
 
-        <h2 className="mt-6 font-script text-6xl text-ivory sm:text-7xl">
+        <h2 className="mt-6 text-6xl font-script text-ivory sm:text-7xl">
           Wedding Location
         </h2>
 
         <div className="gold-divider mt-9">✦</div>
 
-        <div className="mx-auto mt-12 flex h-16 w-16 items-center justify-center rounded-full border border-gold/50 text-gold">
+        <div className="flex items-center justify-center w-16 h-16 mx-auto mt-12 border rounded-full border-gold/50 text-gold">
           <MapPin size={25} strokeWidth={1} />
         </div>
 

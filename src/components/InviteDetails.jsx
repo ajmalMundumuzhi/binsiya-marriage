@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Check, X, MessageCircle, ArrowLeft } from 'lucide-react';
@@ -6,10 +5,10 @@ import { Bouquet } from './Florals';
 import { CALL_NUMBER, INVITE, waLink } from '../config';
 
 const Divider = () => (
-  <div className="mx-auto flex items-center justify-center gap-3">
-    <span className="h-px w-12 bg-gold/60" />
+  <div className="flex items-center justify-center gap-3 mx-auto">
+    <span className="w-12 h-px bg-gold/60" />
     <span className="text-gold">✦</span>
-    <span className="h-px w-12 bg-gold/60" />
+    <span className="w-12 h-px bg-gold/60" />
   </div>
 );
 
@@ -26,10 +25,10 @@ const InviteDetails = ({ onBack }) => {
 
   return (
     <main className="paper-texture relative min-h-[100svh] overflow-hidden px-5 pb-20 pt-8 sm:pt-12">
-      <div className="pointer-events-none absolute -left-24 top-40 h-72 w-72 rounded-full bg-blush/15 blur-3xl" />
+      <div className="absolute rounded-full pointer-events-none -left-24 top-40 h-72 w-72 bg-blush/15 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 top-[60%] h-72 w-72 rounded-full bg-sage/15 blur-3xl" />
 
-      <div className="relative mx-auto max-w-lg">
+      <div className="relative max-w-lg mx-auto">
         <button
           type="button"
           onClick={onBack}
@@ -50,7 +49,7 @@ const InviteDetails = ({ onBack }) => {
         >
           <div className="pointer-events-none absolute inset-[3%] border border-gold/25" />
 
-          <div className="relative flex min-h-44 items-center overflow-hidden px-7 py-9">
+          <div className="relative flex items-center overflow-hidden min-h-44 px-7 py-9">
             <div className="relative z-10 max-w-[75%]">
               <p className="font-serif text-[9px] uppercase tracking-[0.3em] text-sage-dark sm:text-[10px]">
                 We would love to celebrate with you
@@ -73,21 +72,21 @@ const InviteDetails = ({ onBack }) => {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mt-9 text-center"
+          className="text-center mt-9"
         >
           <p className="font-script text-[clamp(2rem,7vw,3rem)] leading-tight text-plum">
             {INVITE.bride} & {INVITE.groom}
           </p>
 
           <p className="mt-3 font-serif text-[10px] uppercase tracking-[0.24em] text-sage-dark sm:text-xs">
-            Thursday · 03 December 2026
+            Monday · 21 December 2026
           </p>
 
           <div className="mt-6">
             <Divider />
           </div>
 
-          <p className="mx-auto mt-6 max-w-sm font-sans text-sm font-light leading-7 text-ink/70">
+          <p className="max-w-sm mx-auto mt-6 font-sans text-sm font-light leading-7 text-ink/70">
             We would be delighted to have you with us as we begin this
             beautiful journey together. Your presence would make our
             celebration even more special.
@@ -95,12 +94,12 @@ const InviteDetails = ({ onBack }) => {
         </motion.section>
 
         <section className="mt-12">
-          <div className="mb-7 text-center">
+          <div className="text-center mb-7">
             <p className="font-serif text-[10px] uppercase tracking-[0.3em] text-sage-dark">
               Wedding celebrations
             </p>
 
-            <h2 className="mt-2 font-script text-4xl text-plum">
+            <h2 className="mt-2 text-4xl font-script text-plum">
               Where & When
             </h2>
           </div>
@@ -113,7 +112,7 @@ const InviteDetails = ({ onBack }) => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.12 }}
-                className="relative border border-gold/30 bg-white/65 px-6 py-7 text-center"
+                className="relative px-6 text-center border border-gold/30 bg-white/65 py-7"
               >
                 <div className="pointer-events-none absolute inset-[7px] border border-gold/15" />
 
@@ -122,7 +121,7 @@ const InviteDetails = ({ onBack }) => {
                     {event.title}
                   </span>
 
-                  <p className="mt-3 font-script text-4xl text-plum">
+                  <p className="mt-3 text-4xl font-script text-plum">
                     {event.time}
                   </p>
 
@@ -130,7 +129,7 @@ const InviteDetails = ({ onBack }) => {
                     {event.date}
                   </p>
 
-                  <div className="mx-auto my-4 h-px w-12 bg-gold/50" />
+                  <div className="w-12 h-px mx-auto my-4 bg-gold/50" />
 
                   <p className="font-sans text-sm leading-6 text-ink/80">
                     {event.venue}
@@ -141,12 +140,12 @@ const InviteDetails = ({ onBack }) => {
           </div>
         </section>
 
-        <section className="mt-12 border-y border-gold/25 py-9 text-center">
+        <section className="mt-12 text-center border-y border-gold/25 py-9">
           <p className="font-serif text-[10px] uppercase tracking-[0.3em] text-sage-dark">
             With the blessings of our families
           </p>
 
-          <h2 className="mt-3 font-script text-4xl text-plum">
+          <h2 className="mt-3 text-4xl font-script text-plum">
             Our Families
           </h2>
 
@@ -154,10 +153,10 @@ const InviteDetails = ({ onBack }) => {
             {INVITE.families.map((family, index) => (
               <div key={family.name}>
                 {index > 0 && (
-                  <div className="mx-auto mb-8 h-px w-12 bg-gold/50" />
+                  <div className="w-12 h-px mx-auto mb-8 bg-gold/50" />
                 )}
 
-                <h3 className="font-script text-4xl text-ink">
+                <h3 className="text-4xl font-script text-ink">
                   {family.name}
                 </h3>
 
@@ -165,7 +164,7 @@ const InviteDetails = ({ onBack }) => {
                   {family.relation}
                 </p>
 
-                <p className="mx-auto mt-2 max-w-sm font-serif text-lg leading-7 text-ink/85">
+                <p className="max-w-sm mx-auto mt-2 font-serif text-lg leading-7 text-ink/85">
                   {family.parents}
                 </p>
 
@@ -177,7 +176,7 @@ const InviteDetails = ({ onBack }) => {
           </div>
         </section>
 
-        <section className="mt-14 text-center">
+        <section className="text-center mt-14">
           <p className="font-serif text-[10px] uppercase tracking-[0.35em] text-sage-dark">
             A celebration of love
           </p>
@@ -198,7 +197,7 @@ const InviteDetails = ({ onBack }) => {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -15 }}
                 transition={{ duration: 0.35 }}
-                className="mt-10 flex flex-wrap items-center justify-center gap-4"
+                className="flex flex-wrap items-center justify-center gap-4 mt-10"
               >
                 <button
                   type="button"
@@ -227,15 +226,15 @@ const InviteDetails = ({ onBack }) => {
               >
                 {response === 'yes' ? (
                   <>
-                    <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-sage/15 text-sage-dark">
+                    <div className="flex items-center justify-center w-20 h-20 mx-auto rounded-full bg-sage/15 text-sage-dark">
                       <Check size={36} strokeWidth={1.6} />
                     </div>
 
-                    <h3 className="mt-7 font-script text-6xl text-plum">
+                    <h3 className="text-6xl mt-7 font-script text-plum">
                       Wonderful!
                     </h3>
 
-                    <p className="mx-auto mt-4 max-w-sm font-serif text-lg leading-8 text-ink/75">
+                    <p className="max-w-sm mx-auto mt-4 font-serif text-lg leading-8 text-ink/75">
                       We're so happy you'll be joining us!
                       <span className="block">
                         Please confirm your response on WhatsApp.
@@ -254,15 +253,15 @@ const InviteDetails = ({ onBack }) => {
                   </>
                 ) : (
                   <>
-                    <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-blush/30 text-plum">
+                    <div className="flex items-center justify-center w-20 h-20 mx-auto rounded-full bg-blush/30 text-plum">
                       <X size={34} strokeWidth={1.6} />
                     </div>
 
-                    <h3 className="mt-7 font-script text-6xl text-plum">
+                    <h3 className="text-6xl mt-7 font-script text-plum">
                       We'll Miss You
                     </h3>
 
-                    <p className="mx-auto mt-4 max-w-sm font-serif text-lg leading-8 text-ink/75">
+                    <p className="max-w-sm mx-auto mt-4 font-serif text-lg leading-8 text-ink/75">
                       Thank you for letting us know.
                       <span className="block">
                         You'll be with us in spirit!
@@ -284,7 +283,7 @@ const InviteDetails = ({ onBack }) => {
         </section>
 
         <footer className="mt-16 text-center">
-          <p className="font-script text-5xl text-plum">
+          <p className="text-5xl font-script text-plum">
             Insha Allah
           </p>
 
@@ -294,7 +293,7 @@ const InviteDetails = ({ onBack }) => {
 
           <a
             href={`tel:${CALL_NUMBER}`}
-            className="mt-5 inline-block font-sans text-xs text-ink/55 underline underline-offset-4"
+            className="inline-block mt-5 font-sans text-xs underline text-ink/55 underline-offset-4"
           >
             Contact the family
           </a>

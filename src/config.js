@@ -6,43 +6,43 @@ export const waLink = (text, number = WHATSAPP_NUMBER) =>
   `https://wa.me/${String(number).replace(/\D/g, '')}?text=${encodeURIComponent(text)}`;
 
 export const INVITE = {
-  groom: 'Zain',
-  bride: 'Sana',
-  dateNumeric: '03 December 2026',
-  weekday: 'Thursday',
+  groom: 'Habeeb Rahman',
+  bride: 'Fathima Binsiya T',
+  dateNumeric: '21 December 2026',
+  weekday: 'Monday',
   arabic: 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ',
   kicker: 'The Wedding Celebration',
-  venue: 'Nova Auditorium, Palazhi',
-  nikkahTime: '10:30 AM',
-  celebrationTime: '12:00 PM – 03:00 PM',
+  venue: 'Pullet Convention Center',
+  nikkahTime: '10:00 AM',
+  celebrationTime: '11:00 AM – 03:00 PM',
   events: [
     {
       number: '01',
       title: 'The Nikkah',
-      date: 'Thursday, 03 December 2026',
-      time: '10:30 AM',
-      venue: 'Nova Auditorium, Palazhi',
+      date: 'Monday, 21 December 2026',
+      time: '10:00 AM',
+      venue: 'Vkpadi Juma Masjid',
     },
     {
       number: '02',
       title: 'Wedding Celebration',
-      date: 'Thursday, 03 December 2026',
-      time: '12:00 PM – 03:00 PM',
-      venue: 'Nova Auditorium, Palazhi',
+      date: 'Monday, 21 December 2026',
+      time: '11:00 AM – 03:00 PM',
+      venue: 'Pullet Convention Center',
     },
   ],
   families: [
     {
-      name: 'Zainulabidheen KP',
+      name: 'Habeeb Rahman',
       relation: 'Son of',
-      parents: 'Mr. K.P Koya & Mrs. Suhana C.V',
-      home: 'Kuttilthazham, Mankavu, Calicut',
+      parents: 'Mr. Ahamed Kutty & Mrs. Asya',
+      home: '',
     },
     {
-      name: 'Sana Ek',
+      name: 'Fathima Binsiya T',
       relation: 'Daughter of',
-      parents: 'Mr. Ek Koya (Late) & Mrs. Sakeena MSV',
-      home: 'Sana Mahal (H), Kovoor, Medical College',
+      parents: 'Mr. Haneefa thari & Mrs. Thahira V',
+      home: '',
     },
   ],
   verse:
@@ -52,7 +52,7 @@ export const INVITE = {
 export const PHOTOS = [
   {
     src: '/couple.jpeg',
-    alt: 'Sana and Zainulabidheen wedding photograph',
+    alt: 'Habeeb Rahman and Fathima Binsiya T wedding photograph',
     pos: '50% 25%',
     zoom: 1,
   },

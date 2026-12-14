@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 
@@ -75,7 +74,7 @@ const Entrance = ({ onStartOpen, opening = false }) => {
           transition={{ duration: 0.8 }}
         >
           <p className="font-serif text-6xl italic font-light leading-tight tracking-wide text-ivory sm:text-7xl">
-            Zain
+            Habeeb
           </p>
 
           <p className="my-4 font-serif text-3xl italic font-light text-gold">
@@ -83,7 +82,7 @@ const Entrance = ({ onStartOpen, opening = false }) => {
           </p>
 
           <p className="font-serif italic font-light leading-tight tracking-wide text-7xl text-ivory sm:text-8xl">
-            Sana
+            Fathima
           </p>
 
           <div className="mt-8 gold-divider text-gold/80">

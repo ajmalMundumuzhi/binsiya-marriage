@@ -17,7 +17,7 @@ export const Envelope = ({ open = false }) => {
         style={{ perspective: 1300 }}
       >
         <svg
-          className="absolute inset-0 h-full w-full"
+          className="absolute inset-0 w-full h-full"
           viewBox="0 0 300 225"
           aria-hidden="true"
         >
@@ -87,7 +87,7 @@ export const Envelope = ({ open = false }) => {
             <svg
               viewBox="0 0 300 124"
               preserveAspectRatio="none"
-              className="h-full w-full"
+              className="w-full h-full"
               aria-hidden="true"
             >
               <polygon
@@ -109,7 +109,7 @@ export const Envelope = ({ open = false }) => {
             <svg
               viewBox="0 0 300 124"
               preserveAspectRatio="none"
-              className="h-full w-full"
+              className="w-full h-full"
               aria-hidden="true"
             >
               <polygon
@@ -134,7 +134,7 @@ export const Envelope = ({ open = false }) => {
 
         <div className="pointer-events-none absolute inset-x-[5%] bottom-[3%] z-[6] flex justify-center opacity-35">
           <span className="font-script text-[clamp(1rem,5vw,1.8rem)] text-plum">
-            Sana & Zainulabidheen
+            Fathima & Habeeb
           </span>
         </div>
       </div>

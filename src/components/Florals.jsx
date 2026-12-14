@@ -87,7 +87,7 @@ export const Bouquet = ({ className = '', flip = false }) => (
   </svg>
 );
 
-export const WaxSeal = ({ className = '', initials = 'S&Z' }) => {
+export const WaxSeal = ({ className = '', initials = 'F&H' }) => {
   const id = useId();
 
   return (
